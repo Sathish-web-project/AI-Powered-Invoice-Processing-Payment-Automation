@@ -1,0 +1,10 @@
+{
+  "description": "Automate invoice extraction, validation, approvals, and payments while tracking suppliers and financial activity in one intelligent platform for finance teams.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

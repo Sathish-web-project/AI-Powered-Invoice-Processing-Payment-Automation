@@ -1,0 +1,2 @@
+search_path = ["ai-service"]
+python_interpreter = "ai-service/.venv/bin/python"
